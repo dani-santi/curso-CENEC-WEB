@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="descrition" content="Daniel Santiago, diseñador gráfico & web, Málaga">
+    <meta name="keywords" content="diseño gráfico, diseño web, wordpress, joomla, html, css">
+    <meta property="og:title" content="página web Daniel Santiago, diseño gráfico & web">
+    <meta property="og:description" content="diseño gráfico & web, Málaga, Wordpress, Joomla, Html, Css">
+    <meta property="og:image" content="enlazar imagen con ruta absoluta, https://sitioweb/imagen/foto.webp">
+    <link rel="canonical" href="https://www.misitioweb.com/pagina-escogida.html">
+    <title>Contacto-Portafolio Daniel Santiago</title>
+    <link id="estilo1" rel="stylesheet" href="estilos/styles.css">
+    <link id="estilo2" rel="stylesheet" href="estilos/altoContraste.css" disabled>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header role="banner"><!--/////////cabecera-HEADER/////////-->
+            <div> <!--Lado izqdo. Logo-->
+                <a href="index.html">
+                <img src="imagenes/logo-dsm.svg" alt="logo Daniel Santiago">
+                </a>
+            </div>
+            
+            <div class="banner-dcho"><!--lado dcho. HEADER imagen-->
+                <ul>
+                    <li>Brand</li>
+                    <li>Design</li>
+                    <li>Web</li>
+                </ul>
+            </div>
+
+            <nav role="navigation" aria-label="Menú principal"><!--menu-navegacion-nav-->
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+                    <li><a href="portafolio.html">Portafolio</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>         
+            </nav>           
+    </header>
+
+    <main role="main"><!--/////////main-contenido/////////-->
+        <section class="presentacion-contacto" tabindex="0">
+            <div><!--Lado Izquierdo-->
+            <h1>Puede ponerse en contacto conmigo 
+                a través de este formulario<!--/////////presentación/////////-->    
+            </h1>
+            <p>Daniel Santiago<br>
+            Diseñador Gráfico & Web.<br>
+            <small><cite>Gracias por pasarte por aquí.</cite></small>
+            </p>
+            </div>
+
+            <div class="contenedor-formulario" role="form" tabindex="0"><!--Lado derecho-->
+                <h2>Formulario de contacto</h2>
+                <form action="gracias.html" method="post" enctype="multipart/form-data">
+                    <fieldset aria-labelledby="informacionGeneral">
+                        <legend id="informacionGeneral">Información General</legend>
+
+                        <label for="Nombre"><span style="color:red;font-size:2rem;">*</span>Nombre:</label><br>
+                        <input type="text" id="Nombre" name="Nombre" required aria-required="true"  
+                        placeholder="Escribe aquí tu nombre" pattern="[A-Za-zÀ-ÿ\u00f1\u00d1\s]+" 
+                        title="Por favor, introduce solo letras.">
+            
+                        <label for="mail"><span style="color:red;font-size:2rem;">*</span>E-mail:</label><br>
+                        <input type="email" id="mail" name="mail" required aria-required="true" 
+                        placeholder="Escribe aquí tu e-mail" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" 
+                        title="Por favor, ingresa un e-mail válido">
+            
+                        <label for="comentario"><span style="color:red;font-size:2rem;">*</span>Comentario:</label><br>
+                        <textarea id="comentario" name="comentario" required aria-required="true" 
+                        placeholder="Escribe aquí tu comentario/mensaje" 
+                        title="Por favor, escribe tu comentario">
+                        </textarea>
+                    </fieldset>
+                    <p><span style="color:red;font-size:2rem;">*</span>Campos obligatorios</p>
+                    <input type="submit" value="Enviar" class="btn" tabindex="0">
+                    <input type="reset" value="Borrar datos" class="btn" tabindex="0">
+                </form>
+            </div>
+        </section>
+
+
+    <p class="icono-subir"><a href="#"><i class="icono-subir fa-solid fa-chevron-up"></i></a></p>
+    <button class="boton-alto-contraste" onclick="cambiarEstilos()"><a href="#">Alto Contraste</a></button>
+    </main>
+
+    <footer role="contentinfo">
+        <!--footer-pie de pagina-->
+        <p>&copy; Web Portafolio Daniel Santiago</p>
+        <ul>
+            <li><i class="icono-blanco fa-solid fa-user"></i>Daniel Santiago</li>
+            <li><i class="icono-blanco fa-solid fa-phone"></i>625 826 824</li>
+            <li><i class="icono-blanco fa-solid fa-at"></i>
+                <a href="mailto:dani.imac.hd@gmail.com">dani.imac.hd@gmail.com</a>
+            </li>
+            <li><i class="icono-blanco fa-solid fa-address-card"></i>
+                <a href="https://es.linkedin.com/in/danielsantiagomaldonado" target="_blank">Linkedin</a>
+            </li>
+        </ul>
+    
+        <ul>
+            <li>
+                <p>Mapa del Sitio:</p>
+            </li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </footer>
+<!--JavaScript para cambiar estilos a ALTO CONTRASTE-->
+<script>
+    function cambiarEstilos() {
+        const estilo1 = document.getElementById('estilo1');
+        const estilo2 = document.getElementById('estilo2');
+
+        if (estilo1.disabled) {
+            estilo1.disabled = false;
+            estilo2.disabled = true;
+        } else {
+            estilo1.disabled = true;
+            estilo2.disabled = false;
+        }
+    }
+</script>
+</body>
+</html>
