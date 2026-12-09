@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineExplorer | Descubre tu próxima serie</title>
+    <link rel="stylesheet" href="estilos.css" />
+    <!-- Añadiremos el enlace a app.js cuando comencemos JavaScript. -->
+     <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a class="logo" href="#inicio" aria-label="CineExplorer, inicio">
+          <span class="logo-icon" aria-hidden="true">▶</span> Cine<span
+            >Explorer</span
+          >
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#explorar" id="ver-catalogo">Explorar</a>
+        </nav>
+
+        <button type="button" class="outline-button" id="abrir-favoritos">
+          ♡ Mi lista <span id="contador-favoritos" class="counter">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="inicio" class="container">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> TU PRÓXIMA HISTORIA EMPIEZA AQUÍ</p>
+          <h1>
+            Hay historias que<br />
+            <em>no puedes dejar de ver.</em>
+          </h1>
+          <p>
+            Explora series, descubre nuevas historias y guarda tus favoritas.
+            Todo tu universo televisivo en un solo lugar.
+          </p>
+          <a class="primary-button" href="#explorar"
+            >Explorar series <span aria-hidden="true">→</span></a
+          >
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="film-frame">
+            <span>01</span>
+            <div class="play">▶</div>
+            <span>REC ●</span>
+          </div>
+          <div class="film-caption">THE NEXT EPISODE / CINEEXPLORER</div>
+        </div>
+      </section>
+      <section id="explorar" class="explore">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EL UNIVERSO DE LAS SERIES</p>
+            <h2 id="titulo_catalogo">Explora el catálogo</h2>
+          </div>
+          <p id="contador-series" class="muted" aria-live="polite">
+            1 serie de ejemplo
+          </p>
+        </div>
+        <div class="toolbar">
+
+          <!-- Buscador -->
+          <div class="search-field">
+            <label for="buscador">Buscar por título</label>
+            <div class="search-input">
+              <span aria-hidden="true">⌕</span>
+              <input id="buscador" type="text"   placeholder="Ej. Breaking Bad, Dark..." />
+            </div>
+          </div>
+          
+
+          <!-- Selector de géneros-->
+          <div>
+            <label for="generos">Género</label>
+            <select id="generos">
+              <option value="">Todos los géneros</option>
+            </select>
+          </div>
+
+
+
+          <div>
+            <label for="ordenar">Rating</label
+            ><select id="rating">
+              <option value="">Cualquier rating</option>
+              <option value="6">Mínimo 6 estrellas</option>
+              <option value="8">Mínimno 8 estrellas</option>
+              <option value="9.5">Mínimno 9.5 estrellas</option>
+            </select>
+          </div>
+
+        </div>
+        <p id="mensaje-catalogo" class="muted" role="status" hidden></p>
+        <div id="catalogo" class="series-grid">
+
+
+
+
+          <!-- TARJETA ESTÁTICA DE EJEMPLO: replicar con JavaScript y datos de TVmaze. -->
+          
+
+
+
+
+          
+        </div>
+        <div class="pagination">
+
+          <button type="button" id="anterior" class="outline-button">← Anterior</button>
+
+          <span id="pagina-actual">Página 1</span>
+
+          <button type="button" id="siguiente" class="outline-button">Siguiente →</button>
+
+        </div>
+
+      </section>
+    </main>
+    <dialog id="modal-serie" class="modal">
+      <div class="modal-header">
+        <h2>Detalles de la serie</h2>
+        <form method="dialog">
+          <button class="close-button" aria-label="Cerrar">×</button>
+        </form>
+      </div>
+      <div id="detalle-serie" class="modal-body">
+        <p class="muted">Aquí aparecerá la información de la serie.</p>
+      </div>
+      <section class="modal-body">
+        <h3>Temporadas y episodios</h3>
+        <label for="temporadas">Temporada</label
+        ><select id="temporadas">
+          <option value="">Selecciona una temporada</option>
+        </select>
+        <div id="episodios"></div>
+      </section>
+    </dialog>
+    <dialog id="modal-favoritos" class="modal">
+      <div class="modal-header">
+        <h2>Mi lista</h2>
+        <form method="dialog">
+          <button class="close-button" aria-label="Cerrar">×</button>
+        </form>
+      </div>
+      <div id="lista-favoritos" class="modal-body">
+        <p class="muted">Todavía no tienes series favoritas.</p>
+      </div>
+    </dialog>
+    <footer>
+      <div class="container footer-inner">
+        <a class="logo" href="#inicio">Cine<span>Explorer</span></a>
+        <p>Un proyecto de aprendizaje con JavaScript y TVmaze.</p>
+      </div>
+    </footer>
+  </body>
+</html>
