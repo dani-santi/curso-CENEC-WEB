@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Condiciones de selección</title>
+  <style>
+body { margin: 24px; font-family: Arial, sans-serif; line-height: 1.5; color: #243247; }
+h1, h2 { color: #174b7a; }
+p.nota { background: #fff1c7; }
+a[href] { text-decoration: underline; }
+a[href="#destino"] { font-weight: bold; }
+a[href^="#taller"] { color: #205b3a; }
+a[href$="final"] { border-bottom: 3px solid #942222; }
+a[title*="ayuda"] { background: #fff1c7; }
+/*PRUEBA
+a[href^="#"] {background:#cdcdcd;}
+*/
+  </style>
+</head>
+<body>
+<h1>Talleres</h1>
+<h2>Información</h2>
+<p class="nota">Párrafo con la clase nota.</p>
+<div class="nota">Caja con la clase nota.</div>
+<p><a href="#destino">Enlace A: destino interno</a></p>
+<p><a href="#talleres">Enlace B: talleres</a></p>
+<p><a href="#resumen-final">Enlace C: resumen final</a></p>
+<p><a href="#ayuda-final" title="Consultar ayuda completa">Enlace D: ayuda</a></p>
+<p id="destino">Destino del enlace A.</p>
+<p id="talleres">Destino B: talleres de lectura.</p>
+<p id="resumen-final">Destino C: resumen de la actividad.</p>
+<p id="ayuda-final">Destino D: información de ayuda.</p>
+</body>
+</html>

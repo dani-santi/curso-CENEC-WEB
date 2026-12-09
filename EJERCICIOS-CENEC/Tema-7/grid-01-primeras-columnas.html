@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primeras columnas Grid</title>
+  <style>
+    .tarjeta {
+      padding: 10px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+    }
+
+    .normal .tarjeta {
+      margin-bottom: 10px;
+    }
+
+    .rejilla {
+      display: grid;
+      grid-template-columns: 200px 200px;
+    }
+
+    .rejilla2 {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 20px 10px;
+      
+    }
+  </style>
+</head>
+<body>
+  <h1>Biblioteca del aula</h1>
+
+  <h2>Sin Grid</h2>
+  <div class="normal">
+    <article class="tarjeta">Libro A</article>
+    <article class="tarjeta">Libro B</article>
+    <article class="tarjeta">Libro C</article>
+    <article class="tarjeta">Libro D</article>
+  </div>
+
+  <h2>Con Grid</h2>
+  <div class="rejilla">
+    <article class="tarjeta">Libro A</article>
+    <article class="tarjeta">Libro B</article>
+    <article class="tarjeta">Libro C</article>
+    <article class="tarjeta">Libro D</article>
+  </div>
+
+  <h2>Con Grid 2</h2>
+  <div class="rejilla2">
+    <article class="tarjeta">Libro A</article>
+    <article class="tarjeta">Libro B</article>
+    <article class="tarjeta">Libro C</article>
+    <article class="tarjeta">Libro D</article>
+    <article class="tarjeta">Libro E</article>
+    <article class="tarjeta">Libro F</article>
+  </div>
+</body>
+</html>

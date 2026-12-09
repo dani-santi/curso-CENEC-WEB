@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Separación por lados</title>
+  <style>
+body { margin: 24px; font-family: Arial, sans-serif; color: #243247; line-height: 1.5; }
+h1 { font-size: 1.7rem; }
+h2 { font-size: 1.2rem; }
+.tarjeta { border: 2px solid #174b7a; background: #e6f2ff; margin: 12px 0; }
+.uno { padding: 12px; }
+.dos { padding: 8px 32px; }
+.tres { padding: 8px 32px 24px; }
+.cuatro { padding: 8px 32px 24px 48px; }
+  </style>
+</head>
+<body>
+<h1>El mismo contenido con cuatro rellenos</h1>
+<p>1 valor: 12px en todos los lados.</p>
+<div class="tarjeta uno">Horario de la biblioteca.</div>
+<p>2 valores: 8px verticales y 32px horizontales.</p>
+<div class="tarjeta dos">Horario de la biblioteca.</div>
+<p>3 valores: 8px arriba, 32px a los lados y 24px abajo.</p>
+<div class="tarjeta tres">Horario de la biblioteca.</div>
+<p>4 valores: 8px arriba, 32px derecha, 24px abajo y 48px izquierda.</p>
+<div class="tarjeta cuatro">Horario de la biblioteca.</div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparación auto-fill y auto-fit</title>
+  <style>
+    .catalogo {
+      display: grid;
+      width: 800px;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .con-fill {
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+
+    .con-fit {
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .tarjeta {
+      padding: 10px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Columnas ocupadas y vacías</h1>
+
+  <h2>Auto-fill</h2>
+  <div class="catalogo con-fill">
+    <article class="tarjeta">A</article>
+    
+  </div>
+
+  <h2>Auto-fit</h2>
+  <div class="catalogo con-fit">
+    <article class="tarjeta">A</article>
+    
+  </div>
+</body>
+</html>

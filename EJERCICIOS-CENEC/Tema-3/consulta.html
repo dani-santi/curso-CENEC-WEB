@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta del catálogo</title>
+</head>
+<body>
+  <h1>Consulta del catálogo</h1>
+  <p>Esta demostración permite observar el envío. No realiza búsquedas.</p>
+  <form method="get">
+    <p>
+      <label for="busqueda">Palabra que quieres buscar:</label>
+      <input type="search" id="busqueda" name="q" required>
+    </p>
+    <hr>
+     <p><strong> secciones del tema 4 form: id, name, value y label:</strong></p>
+    <p>Si la casilla está marcada se envía avisos=si: avisos es el nombre del dato</p>
+    <input type="checkbox" id="noticias" name="avisos" value="si">
+    <label for="noticias">Quiero recibir novedades</label>
+    <br>
+
+    <hr>
+    <p id="ayuda-codigo"><strong>Introduce cinco dígitos, por ejemplo 29001.</strong></p>
+  <label for="codigo">Código postal:</label>
+  <input type="text" id="codigo" name="codigo_postal"
+       placeholder="introduce tu C.P."
+       inputmode="numeric" pattern="[0-9]{5}"
+       aria-describedby="ayuda-codigo" required>
+  <br>
+  <hr>
+  <p><strong>Automplete</strong></p>
+  <p>
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+</p>
+<p>
+  <label for="correo">Correo electrónico:</label>
+  <input type="email" id="correo" name="correo" autocomplete="email" required>
+</p>
+<p>
+  <label for="web">Sitio web, si tienes uno:</label>
+  <input type="url" id="web" name="web" placeholder="https://ejemplo.com">
+</p>
+<p>
+  <label for="telefono">Teléfono de contacto:</label>
+  <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+</p>
+
+<hr>
+<p><strong>Contraseñas-Password</strong></p>
+<label for="clave-nueva">Elige una nueva contraseña:</label>
+<input type="password" id="clave-nueva" name="clave" autocomplete="new-password" required>
+<br><br>
+<label for="clave-acceso">Contraseña de tu cuenta:</label>
+<input type="password" id="clave-acceso" name="clave" autocomplete="current-password" required>
+<br><br>
+<hr>
+<p><strong>Cantidades, rangos, fechas y horas</strong></p>
+<p>
+  <label for="plazas">Número de plazas:</label>
+  <input type="number" id="plazas" name="plazas" min="1" max="4" step="1" required>
+</p>
+<p>
+  <label for="fecha">Fecha de la visita:</label>
+  <input type="date" id="fecha" name="fecha" required>
+</p>
+<p>
+  <label for="hora">Hora preferida:</label>
+  <input type="time" id="hora" name="hora">
+</p>
+<p>
+  <label for="volumen">Volumen de la demostración:</label>
+  <input type="range" id="volumen" name="volumen" min="0" max="100" step="5" value="50"
+  oninput="valorActual.value = this.value">
+  <output id="valorActual">50</output>
+</p>
+
+    <br><br>
+    <button type="submit">Preparar consulta</button>
+  </form>
+</body>
+</html>

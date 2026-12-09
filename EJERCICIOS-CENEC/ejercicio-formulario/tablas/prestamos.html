@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Préstamos de la biblioteca</title>
+</head>
+<body>
+  <h1>Biblioteca del centro</h1>
+  <table border="1" cellpadding="10">
+    <caption>Préstamos por categoría durante enero y febrero</caption>
+    <thead>
+      <tr>
+        <th scope="col">Categoría</th>
+        <th scope="col">Enero</th>
+        <th scope="col">Febrero</th>
+        <th scope="col">Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Programación</th>
+        <td>12</td>
+        <td>15</td>
+        <td>27</td>
+      </tr>
+      <tr>
+        <th scope="row">Bases de datos</th>
+        <td>8</td>
+        <td>10</td>
+        <td>18</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th scope="row">Total de préstamos</th>
+        <td>20</td>
+        <td>25</td>
+        <td>45</td>
+      </tr>
+    </tfoot>
+  </table>
+<br><br>
+  <!--TABLA COLSPAn-->
+  <h2>Tabla colspan</h2>
+  <table border="1" cellpadding="10">
+  <caption>Material disponible para préstamo</caption>
+  <thead>
+    <tr>
+      <th scope="col">Material</th>
+      <th scope="col">Ubicación</th>
+      <th scope="col">Unidades</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Portátiles</th>
+      <td>Aula 1</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th scope="row">Proyectores</th>
+      <td>Almacén</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th scope="row" colspan="2">Total de unidades</th>
+      <td>10</td>
+    </tr>
+  </tfoot>
+</table>
+
+<br><br>
+<h2>tabla rowspan</h2>
+<table border="1" cellpadding="10">
+  <caption>Sesiones del turno de mañana</caption>
+  <thead>
+    <tr>
+      <th scope="col">Turno</th>
+      <th scope="col">Sesión</th>
+      <th scope="col">Hora</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="rowgroup" rowspan="2">Mañana</th>
+      <th scope="row">HTML</th>
+      <td>09:00</td>
+    </tr>
+    <tr>
+      <th scope="row">Bases de datos</th>
+      <td>11:00</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

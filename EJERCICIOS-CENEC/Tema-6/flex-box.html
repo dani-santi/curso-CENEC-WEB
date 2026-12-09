@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una decisión: activar Flexbox</title>
+  <style>
+body {
+  margin: 16px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+.grupo {
+  border: 1px solid #345;
+  padding: 8px;
+}
+.taller {
+  background-color: #c9e1f3;
+  padding: 8px;
+}
+.con-flex {
+  display: flex;
+  flex-direction:row;
+  justify-content:space-around;
+}
+  </style>
+</head>
+<body>
+<h1>Organizar el grupo</h1>
+<h2>Flujo normal</h2>
+<div class="grupo">
+    <div class="taller">Foto</div>
+    <div class="taller">Relato</div>
+    <div class="taller">Ajedrez</div>
+</div>
+
+<h2>Solo cambiamos display</h2>
+<div class="grupo con-flex">
+    <div class="taller">Foto</div>
+    <div class="taller">Relato</div>
+    <div class="taller">Ajedrez</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        img {
+            width:100%;
+            display:block;
+        }
+
+        p {
+            background: palegoldenrod;
+            margin:3em;
+        }
+        .container {
+            background:lightyellow;
+            gap:10px;
+            display:grid;
+            grid-auto-rows:auto;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        }
+
+        .container div {
+            background:lightcoral;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+             <img src="imagenes/01-star.jpg">
+             <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus placeat neque repudiandae quaerat sint suscipit pariatur quidem nostrum, necessitatibus ut nobis quod, veritatis recusandae ipsam aperiam nam excepturi harum dicta?</p>
+        </div>
+
+        <div>
+             <img src="imagenes/02-star.jpg"> 
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus placeat neque repudiandae quaerat
+                sint suscipit pariatur quidem?</p>
+        </div>
+
+        <div>
+            <img src="imagenes/03-star.jpg">
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus placeat neque repudiandae nostrum, necessitatibus ut nobis quod, veritatis recusandae ipsam aperiam nam excepturi harum dicta?</p>
+        </div>
+
+        <div>
+            <img src="imagenes/04-star.jpg">
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit.  quidem nostrum, necessitatibus ut nobis quod, veritatis recusandae ipsam aperiam nam
+                excepturi harum dicta?</p>
+        </div>
+
+        <div>
+            <img src="imagenes/05-star.jpg">
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                sint suscipit pariatur quidem nostrum, necessitatibus ut nobis quod, veritatis recusandae ipsam aperiam nam
+                excepturi harum dicta?</p>
+        </div>
+
+        <div>
+            <img src="imagenes/01-star.jpg">
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus placeat neque repudiandae quaerat excepturi harum dicta?</p>
+        </div>
+
+        <div>
+            <img src="imagenes/02-star.jpg">
+            <p>Texto de Star Wars Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus placeat neque repudiandae quaerat-</p>
+        </div>
+    </div>
+    
+</body>
+</html>

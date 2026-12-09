@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ocupar más de una celda</title>
+  <style>
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 70px;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .tarjeta {
+      padding: 10px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+    }
+
+    .ancha {
+      grid-column: 1 / 3;
+    }
+
+    /*PRUEBA*/
+  div.catalogo article:nth-child(4) {
+      background-color: tomato;
+      grid-column: 2 / 4;
+   }
+
+    .alta {
+      grid-row: span 2;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tarjetas destacadas</h1>
+
+  <h2>Una tarjeta ocupa dos columnas</h2>
+  <div class="catalogo">
+    <article class="tarjeta ancha">A. Destacada</article>
+    <article class="tarjeta">B</article>
+    <article class="tarjeta">C</article>
+    <article class="tarjeta">D</article>
+    <!--SE HA ELIMANDO ESTA FILA article class="tarjeta"-->
+  </div>
+
+  <h2>Una tarjeta ocupa dos filas</h2>
+  <div class="catalogo">
+    <article class="tarjeta alta">A. Destacada</article>
+    <article class="tarjeta">B</article>
+    <article class="tarjeta">C</article>
+    <article class="tarjeta">D</article>
+    <!--SE HA ELIMANDO ESTA FILA article class="tarjeta"-->
+  </div>
+</body>
+</html>

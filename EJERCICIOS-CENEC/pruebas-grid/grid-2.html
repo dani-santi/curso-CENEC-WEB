@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid-2</title>
+    <style>
+        
+        .container {
+
+            background: moccasin;
+            display:grid;
+            /*grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));*/
+            /*grid-template-rows: repeat(auto-fill, minmax(300px, 1fr));*/
+            /*grid-template-columns: repeat(3, 1fr);*/
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 1fr);                       
+            gap:1em;
+            padding: 1em;
+        }
+
+        .header {
+            /*grid-area: header;*/
+            background: lightsteelblue;
+            grid-column: 1 /5;
+            border:2px solid darkgreen;
+            display:grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 1em;;
+        }
+        .nav {
+            /*grid-area:nav;*/
+            grid-column:2/4;
+            background:peachpuff;
+            border:1px solid black;
+        }
+        .nav ul {
+            display:flex;
+            justify-content:space-around;
+        }
+        .main {
+            grid-column:2 / 4;
+            background: darkkhaki;
+        }
+
+        .footer {
+            grid-column:1/5;
+            background: darksalmon;
+        }
+
+        .item {
+            border:1px solid orange;
+        }
+
+        @media (max-width:400px) {
+            .container {
+                grid-template-columns:1fr;                
+            }
+
+            .header, .main, .footer {
+                grid-column: 1 / 4;
+                padding:0;
+            }
+
+            .nav {
+                display:block;
+                grid-column:1 / 5;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item header">1 Header
+            <div class="item nav">2 Nav
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Acerca mí</a></li>
+                    <li><a href="#">Portafolio</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="item main">3 Main</div>
+        <!--<div class="item">4 Sidebar</div>-->
+        <div class="item footer">5 footer</div>
+        <!--<div class="item">6</div>
+        <div class="item">7</div>
+        <div class="item">8</div>
+        <div class="item">9</div>
+        <div class="item">10</div>-->
+    </div>
+</body>
+</html>

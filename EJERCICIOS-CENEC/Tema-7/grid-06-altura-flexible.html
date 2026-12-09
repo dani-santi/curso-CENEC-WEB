@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filas que pueden crecer</title>
+  <style>
+    /*
+    .catalogo {
+      display: grid;
+      width: 420px;
+      grid-template-columns: 1fr 1fr;
+      grid-auto-rows: minmax(90px, auto);
+      gap: 12px;
+    }
+      */
+
+    .catalogo {
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-gap: 10px;
+      grid-auto-rows: minmax(80px auto);
+      width:80%;
+      margin: 0 auto;
+      overflow-wrap:anywhere;
+    }
+
+    .tarjeta {
+      padding: 10px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Libros de la biblioteca</h1>
+
+  <div class="catalogo">
+    <article class="tarjeta">A. Libro breve.</article>
+    <article class="tarjeta">
+      B. Este libro tiene una descripción mucho más larga.
+      Trata de un viaje y explica las aventuras de sus personajes
+      a lo largo de diferentes lugares PALABRAEXTENSALARGAomvaookddmeiojoiefjoiejfoijejfoiefoiefoijfaiJFIJFOFKDSOFKPASDOKFPÒDFKP`DOFKkgrgkopkeprokgksdksk.
+    </article>
+    <article class="tarjeta">C. Otro libro.</article>
+    <article class="tarjeta">D. Libro final.</article>
+  </div>
+</body>
+</html>

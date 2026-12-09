@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una página organizada por áreas</title>
+  <style>
+    .pagina {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      grid-template-areas:
+        "cabecera cabecera"
+        "menu contenido"
+        "pie pie";
+      gap: 12px;
+    }
+
+    .cabecera { grid-area: cabecera;}
+    .menu { grid-area: menu; }
+    .contenido { grid-area: contenido; }
+    .pie { grid-area: pie; }
+
+    .cabecera, .menu, .contenido, .pie {
+      padding: 12px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="pagina">
+    <header class="cabecera">CABECERA</header>
+
+    <nav class="menu">MENÚ</nav>
+
+    <main class="contenido">
+      <h1>Contenido principal</h1>
+      <p>Aquí aparecerían las noticias o los recursos.</p>
+    </main>
+
+    <footer class="pie">PIE DE PÁGINA</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto-fill y auto-fit adaptables</title>
+  <style>
+    .catalogo {
+      display: grid;
+      width: 100%;
+      max-width: 800px;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .con-fit {
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .tarjeta {
+      padding: 10px;
+      border: 1px solid navy;
+      background-color: #e6f2ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Compara cambiando el ancho de la ventana</h1>
+
+  <h2>Auto-fill</h2>
+  <div class="catalogo">
+    <article class="tarjeta">A</article>
+    <article class="tarjeta">B</article>
+  </div>
+
+  <h2>Auto-fit</h2>
+  <div class="catalogo con-fit">
+    <article class="tarjeta">A</article>
+    <article class="tarjeta">B</article>
+  </div>
+</body>
+</html>

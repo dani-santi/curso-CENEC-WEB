@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadenas que no caben</title>
+  <style>
+body { margin: 24px; font-family: Arial, sans-serif; color: #243247; line-height: 1.5; }
+h1 { font-size: 1.7rem; }
+h2 { font-size: 1.2rem; }
+.caja { width: 220px; padding: 12px; border: 2px solid #174b7a; margin: 20px 0; }
+.partible { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<h1>La misma cadena en dos cajas</h1>
+<p>Sin permitir nuevos puntos de división:</p>
+<div class="caja">Informacionextraordinariamentelargasinseparaciones</div>
+<p>Permitiendo dividir cuando hace falta:</p>
+<div class="caja partible">Informacionextraordinariamentelargasinseparaciones Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque elementum pulvinar sodales. Vestibulum pharetra est eget sodales dapibus. Duis est tortor, faucibus </div>
+</body>
+</html>

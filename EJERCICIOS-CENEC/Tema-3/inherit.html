@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inherit, initial y unset</title>
+  <style>
+    .padre {
+      font-style: italic;
+      padding: 20px;
+      background-color: #fff1c7;
+    }
+
+    .padre p {
+      border: 1px solid tomato;
+      margin: 8px 0;
+    }
+
+    .heredar {
+      font-style: inherit;
+      padding: inherit;
+    }
+
+    .inicial {
+      font-style: initial;
+      padding: initial;
+    }
+
+    .reiniciar {
+      font-style: unset;
+      padding: unset;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tres decisiones sobre dos propiedades</h1>
+
+  <section class="padre">
+    <p class="heredar">A. Heredo la cursiva y pido también el relleno.</p>
+    <p class="inicial">B. Utilizo los valores iniciales.</p>
+    <p class="reiniciar">C. Heredo la cursiva, pero no el relleno.</p>
+  </section>
+</body>
+</html>

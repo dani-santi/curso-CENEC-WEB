@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+<!--/////////////////////////////////////////////////////-->
+    <form action="/login" method="post">
+        <label for="username">Nombre de usuario:</label>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="paswordc">Confirmar contraseña</label>
+        <input type="password" id="passwordc" name="passwordc" autocomplete="new-password" required><br><br>
+
+        <input type="password" autocomplete="current-password" id="current-password" required><br>
+
+        <input type="submit" value="Iniciar Sesión">
+        <br>
+    </form>
+<!--/////////////////////////////////////////////////////-->
+    <p>&nbsp;</p>
+
+<!--/////////////////////////////////////////////////////-->
+    <form action="/submit-form" method="post">
+        <fieldset>
+            <legend>Seleccione sus frutas favoritas:</legend>
+            <label for="manzana">
+                <input type="checkbox" id="manzana" name="frutas" value="manzana">
+                Manzana
+            </label>
+            <br>
+            <label for="naranja">
+                <input type="checkbox" id="naranja" name="frutas" value="naranja">
+                Naranja
+            </label>
+            <br>
+            <label for="platano">
+                <input type="checkbox" id="platano" name="frutas" value="platano">
+                Plátano
+            </label>
+        </fieldset>
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+<!--/////////////////////////////////////////////////////-->
+    <p>&nbsp;</p>
+
+<!--/////////////////////////////////////////////////////-->
+    <form>
+    <fieldset>
+        <legend>¿Cuál es tu color favorito?</legend>
+
+        <input type="radio" id="color1" name="color" value="rojo">
+        <label for="color1">Rojo</label><br>
+
+        <input type="radio" id="color2" name="color" value="azul">
+        <label for="color2">Azul</label><br>
+
+        <input type="radio" id="color3" name="color" value="verde">
+        <label for="color3">Verde</label><br>
+    </fieldset>
+    <br>
+  <input type="submit" value="Enviar">
+    </form>
+<!--/////////////////////////////////////////////////////-->
+<p>&nbsp;</p>
+
+<!--/////////////////////////////////////////////////////-->
+<form>
+    <fieldset>
+        <legend>Campo número</legend>
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" placeholder="1" name="cantidad" min="1" max="10"><br>
+        <br>
+        <input type="submit" value="enviar">
+    </fieldset>
+</form>
+<!--/////////////////////////////////////////////////////-->
+<br>
+
+<!--/////////////////////////////////////////////////////-->
+<form>
+    <fieldset>
+        <legend>Calendario</legend>
+        <label for="date">Datos</label>
+        <input type="date" id="cumpleanos" name="cumpleanos" requierd>
+    </fieldset>
+<br>
+    <fieldset>
+        <legend>Hora</legend>
+        <label for="hora">Hora</label>
+        <input type="time" id="hora-evento" name="hora-evento" required>
+        <br><br>
+        <input type="submit" value="enviar">
+    </fieldset>
+<br>
+    <fieldset>
+        <legend>Archivo</legend>
+        <label for="archivo">Subir archivo</label>
+        <br><br>
+        <input type="file" id="archivo" name="archivo" accept=".pdf,.doc,docx,.jpg">
+        <p>*Sólo se admite archivos .doc, .pdf, .jpg</p>
+    </fieldset>
+</form>
+<!--/////////////////////////////////////////////////////-->
+
+</body>
+</html>

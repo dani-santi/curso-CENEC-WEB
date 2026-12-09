@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Márgenes que se juntan</title>
+  <style>
+body { margin: 24px; font-family: Arial, sans-serif; color: #243247; line-height: 1.5; }
+h1 { font-size: 1.7rem; }
+h2 { font-size: 1.2rem; }
+.marco { border: 2px solid #777; padding: 1px; }
+.bloque { height: 40px; background: #cce3fa; border: 1px solid #174b7a; }
+.primero { margin-bottom: 20px; }
+.segundo { margin-top: 30px; }
+  </style>
+</head>
+<body>
+<h1>El hueco entre dos bloques</h1>
+<p>El primero pide 20px por abajo y el segundo 30px por arriba.</p>
+<div class="marco">
+    <div class="bloque primero">Primero</div>
+    <div class="bloque segundo">Segundo</div>
+</div>
+</body>
+</html>
