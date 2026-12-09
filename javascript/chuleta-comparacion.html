@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuleta operadores comparacion</title>
+    <style>
+        p {
+            width:70%;
+            margin:20px auto;
+        }
+        ul {
+            width:70%;
+            margin:0 auto;
+        }
+    </style>
+</head>
+<body>
+    
+        <p>
+            Para que tengas una chuleta rápida a mano siempre que estés haciendo ejercicios, 
+            aquí tienes el resumen definitivo de tus reglas mentales:<br>
+        </p>
+            <ul>
+                <li>=== -> <strong>¿Son exactamente iguales?</strong></li>
+                <li>!== -> <strong>¿Son diferentes?</strong></li>
+                <li>&& -> <strong>¿Se cumplen TODAS?</strong> (Y)</li>
+                <li>|| -> <strong>¿Se cumple AL MENOS UNA?</strong> (O)</li>
+                <li><strong>!variable</strong> -> Tradúcelo mentalmente a <strong>variable === false</strong></li>
+            </ul>
+        <p>
+        Guarda esta pequeña guía cerca de tu editor y úsala sin prisa en tus próximos ejercicios.<br>
+        Con la práctica diaria, llegará un momento en que tu cerebro traducirá estos símbolos de <br>
+        forma automática sin tener que pensarlo.
+        </p>
+
+        <p>
+            Tu razonamiento sobre el contenido es perfecto, solo te falta aplicar el resultado de esa pregunta. <br>
+            <br>Exactamente, false !== false pregunta si false es diferente de false, <strong>y como no son diferentes</strong> (son iguales), <br>
+            la respuesta de JavaScript es false.<br>
+Para no liarte con tantos true y false mezclados, ayuda mucho leer los operadores como preguntas directas en español:<br>
+<ul>
+    <li><strong> === significa: "¿Son iguales?"</strong></li>
+    <li> <strong>== significa: "¿Son diferentes?"</strong></li>
+</ul>
+
+<p>Si lo lees como una pregunta, la tabla cobra todo el sentido:</p>
+
+<ul>
+    <li><strong>1. true === true</strong></li>
+    <li>La pregunta: ¿Es true igual a true?</li>
+    <li>La respuesta: Sí, son iguales (true).</li>
+</ul><br>
+
+<ul>
+    <li><strong>2. true === false</strong></li>
+    <li>La pregunta: ¿Es true igual a false?</li>
+    <li>La respuesta: No, no son iguales (false).</li>
+</ul><br>
+
+<ul>
+    <li><strong>3. false !== false</strong></li>
+    <li>La pregunta: ¿Es false diferente de false?</li>
+    <li>La respuesta: No, son exactamente iguales. <br>
+        Por lo tanto, <br>
+        la afirmación de que "son diferentes" es mentira (false).</li>
+</ul>
+
+<p>Un ejemplo con números para verlo más claro <br>
+Imagina que sustituyes false por el número 5:
+</p>
+
+<ul>
+    <li>5 === 5 -> ¿Es 5 igual a 5? -> <strong>true</strong> (Verdad).</li>
+    <li>5 !== 5 -> ¿Es 5 diferente de 5? -> <strong>false</strong> (Mentira, 5 no es diferente de 5).</li>
+    <li>5 === 5 -> ¿Es 5 igual a 5? -> <strong>true</strong> (Verdad).</li>
+</ul>
+
+</p>
+    
+</body>
+</html>

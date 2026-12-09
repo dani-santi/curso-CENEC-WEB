@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reto: formulario con validaciones</title>
+  <link rel="stylesheet" href=stilo-reto.css>
+  <script src="reto-formulario.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Inscripción al taller</h1>
+    <p>Los campos obligatorios se validan individualmente.</p>
+
+<!--/////////////////////FORMULARIO/////////////////////-->
+
+    <form id="inscripcion" novalidate>
+
+      <div class="campo"><!--:::::::::NOMBRE:::::::::-->
+        <label for="nombre">Nombre completo *</label>
+        <input id="nombre" name="nombre" type="text"
+               aria-describedby="error-nombre">
+        <span class="mensaje-error" id="error-nombre"></span>
+      </div>
+
+      <div class="campo">
+        <label for="correo">Correo electrónico *</label>
+        <input id="correo" name="correo" type="email"
+               aria-describedby="error-correo">
+        <span class="mensaje-error" id="error-correo"></span>
+      </div>
+
+      <div class="campo">
+        <label for="telefono">Teléfono *</label>
+        <input id="telefono" name="telefono" type="tel"
+               aria-describedby="error-telefono">
+        <span class="mensaje-error" id="error-telefono"></span>
+      </div>
+
+      <div class="campo">
+        <label for="edad">Edad *</label>
+        <input id="edad" name="edad" type="number"
+               aria-describedby="error-edad">
+        <span class="mensaje-error" id="error-edad"></span>
+      </div>
+
+      <div class="campo">
+        <label for="clave">Contraseña *</label>
+        <input id="clave" name="clave" type="password"
+               aria-describedby="error-clave">
+        <span class="mensaje-error" id="error-clave"></span>
+      </div>
+
+      <div class="campo">
+        <label for="fecha">Fecha de incorporación *</label>
+        <input id="fecha" name="fecha" type="date"
+               aria-describedby="error-fecha">
+        <span class="mensaje-error" id="error-fecha"></span>
+      </div>
+
+      <div class="campo">
+        <label for="curso">Curso *</label>
+        <select id="curso" name="curso" aria-describedby="error-curso">
+          <option value="">-- Selecciona --</option>
+          <option value="DAW">Desarrollo de Aplicaciones Web</option>
+          <option value="DAM">Desarrollo de Aplicaciones Multiplataforma</option>
+        </select>
+        <span class="mensaje-error" id="error-curso"></span>
+      </div>
+
+      <fieldset id="grupo-modalidad" class="campo grupo"
+                aria-describedby="error-modalidad">
+        <legend>Modalidad *</legend>
+        <label><input type="radio" name="modalidad" value="online"> Online</label>
+        <label><input type="radio" name="modalidad" value="presencial"> Presencial</label>
+        <span class="mensaje-error" id="error-modalidad"></span>
+      </fieldset>
+
+      <fieldset id="grupo-tecnologias" class="campo grupo"
+                aria-describedby="error-tecnologias">
+        <legend>Tecnologías que te interesan *</legend>
+        <label><input type="checkbox" name="tecnologia" value="HTML"> HTML</label>
+        <label><input type="checkbox" name="tecnologia" value="CSS"> CSS</label>
+        <label><input type="checkbox" name="tecnologia" value="JavaScript"> JavaScript</label>
+        <span class="mensaje-error" id="error-tecnologias"></span>
+      </fieldset>
+
+      <div class="campo">
+        <label for="motivacion">¿Por qué quieres inscribirte? *</label>
+        <textarea id="motivacion" name="motivacion" rows="3"
+                  aria-describedby="error-motivacion"></textarea>
+        <span class="mensaje-error" id="error-motivacion"></span>
+      </div>
+
+      <div class="campo">
+        <label for="horas">Horas disponibles por semana:
+          <output id="valor-horas" for="horas">1</output>
+        </label>
+        <input id="horas" name="horas" type="range" min="1" max="10" value="1"
+               aria-describedby="error-horas">
+        <span class="mensaje-error" id="error-horas"></span>
+      </div>
+
+      <div class="campo">
+        <label for="color">Elige tu color de identificación *</label>
+        <input id="color" name="color" type="color" value="#ffffff"
+               aria-describedby="error-color">
+        <span class="mensaje-error" id="error-color"></span>
+      </div>
+
+      <div class="campo">
+        <label for="archivo">Justificante (PDF, opcional, máximo 2 MB)</label>
+        <input id="archivo" name="archivo" type="file" accept=".pdf,application/pdf"
+               aria-describedby="error-archivo">
+        <span class="mensaje-error" id="error-archivo"></span>
+      </div>
+
+      <div class="campo">
+        <label>
+          <input id="condiciones" name="condiciones" type="checkbox"
+                 aria-describedby="error-condiciones">
+          Acepto las condiciones *
+        </label>
+        <span class="mensaje-error" id="error-condiciones"></span>
+      </div>
+
+      <button type="submit">Enviar inscripción</button>
+    </form>
+
+    <section aria-live="polite">
+      <h2>Resultado</h2>
+      <pre id="resultado">Todavía no se ha enviado el formulario.</pre>
+    </section>
+  </main>
+</body>
+</html>

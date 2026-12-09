@@ -1,0 +1,107 @@
+/*reset basico*/
+* {
+    margin:0;
+    padding:0;
+}
+/*---------------------*/
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background: #f4f6f8;
+  color: #243044;
+}
+
+ h1, h2 {
+    color:#1558a6;
+ }
+
+main {
+  max-width: 720px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+}
+
+.campo { 
+    margin: 18px 0;
+    background:#efefef;
+    padding:10px;
+    border-radius: 10px;
+ }
+
+ .campo input {
+    background:moccasin;
+ }
+
+.campo > label, legend {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="color"]),
+select, textarea {
+  width: 100%;
+  padding: 9px;
+  border: 2px solid #aab4c0;
+  border-radius: 5px;
+  font: inherit;
+  margin:5px 0;
+}
+
+input[type="color"] {
+  width: 90px;
+  height: 45px;
+  border: 2px solid #aab4c0;
+  border-radius: 5px;
+}
+
+.grupo {
+  border: 2px solid #aab4c0;
+  border-radius: 5px;
+  padding: 12px;
+}
+
+.grupo label {
+  display: inline-block;
+  margin: 5px 14px 5px 0;
+  font-weight: normal;
+}
+
+.mensaje-error {
+  display: block;
+  color: #a40019;
+  font-size: 0.9rem;
+  min-height: 1.3em;
+  margin-top: 4px;
+}
+
+
+
+
+
+/* Para campos individuales y fieldsets con error */
+.invalido {
+  border-color: #c00024 !important;
+  background-color: #fff0f2;
+}
+
+/* No usar solo color: también mostramos texto */
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #1558a6;
+  color: white;
+  cursor: pointer;
+}
+
+#resultado {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
